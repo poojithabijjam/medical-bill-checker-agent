@@ -1,0 +1,3 @@
+[{"id":"correct","items":[{"code":"99213","desc":"office visit","price":150}],"expected":[]},
+{"id":"duplicate","items":[{"code":"99213","desc":"office visit","price":150},{"code":"99213","desc":"office visit","price":150}],"expected":["duplicate"]},
+{"id":"inflated","items":[{"code":"99213","desc":"office visit","price":900}],"expected":["inflated"]}]
